@@ -17,6 +17,8 @@
 ### Admin side
 ![image](https://user-images.githubusercontent.com/54688836/175793838-0b5309a9-580d-4fda-a69a-4bcb9ecd2330.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793844-ba98774a-0ebb-4ec6-a840-bdce761a740e.png)
+![image](https://user-images.githubusercontent.com/54688836/175793864-747f3392-531e-4855-93b9-b0d1b674313f.png)
+
 
 
 
