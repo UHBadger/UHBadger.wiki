@@ -64,7 +64,7 @@ Admin only can delete user who send deletion request.
 
 ## Security notes, caveats and disclaimers
 
-## A release license
+## License
 MIT License
 
 Copyright (c) 2022
