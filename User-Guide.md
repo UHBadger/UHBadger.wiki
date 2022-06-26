@@ -27,15 +27,18 @@ $ meteor npm run start
 ```
 
 ## Application functionality
-** Landing Page **
+### Landing Page
    If you are new user, you can click register button to sign up as new user.  If not, click Login button to login in your account.
 ![image](https://user-images.githubusercontent.com/54688836/175831810-16483a49-0f25-4fad-aadb-46dc17e956ea.png)
 ### Client Side
+### SignUp Page
 ![image](https://user-images.githubusercontent.com/54688836/175793642-61e4d6c7-cf8e-4184-9b92-20424b4efff4.png)
+### Spending Page
 ![image](https://user-images.githubusercontent.com/54688836/175831620-273e761b-9ced-4500-802e-3c5a84eb2408.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793681-808dd012-3e21-4283-a9bb-c8b05c5f1cff.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793692-a909a21b-48fd-4d4f-aa25-a2f40447d573.png)
 ![image](https://user-images.githubusercontent.com/54688836/175831648-164080d9-77fe-4bb4-b01c-5c77915cd350.png)
+### Planning Page
 ![image](https://user-images.githubusercontent.com/54688836/175793722-f66f3df2-ce9d-42f7-a10e-13ed52683169.png)
 ![image](https://user-images.githubusercontent.com/54688836/175831713-d8db24be-e474-46f2-adfe-af145578cfd2.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793738-419b23b8-b5df-4f84-a326-eaa87b0f3f28.png)
