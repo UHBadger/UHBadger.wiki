@@ -1,5 +1,33 @@
-## Step-by-step guide 
-### User Side
+## Installation
+
+First, [install Meteor](https://www.meteor.com/developers/install).
+
+Second, download [UHBadger](https://github.com/UHBadger/UHBadger), and request permission to gain access to UHBadger. 
+
+Third, cd into the app/ directory and install required libraries: meteor:
+
+```
+$ meteor npm install
+```
+
+## Running the Application
+
+After installation, you can run the application by typing:
+
+```
+$ meteor npm run start
+```
+The first time running the application will add default users: 
+
+```
+$ meteor npm run start
+
+> meteor-application-template-react@ start /Users/hanyeji/Desktop/github/UHBadger/app
+> meteor --no-release-check --exclude-archs web.browser.legacy,web.cordova --settings ../config/settings.development.json
+```
+
+## Application functionality
+### Client Side
 ![image](https://user-images.githubusercontent.com/54688836/175793642-61e4d6c7-cf8e-4184-9b92-20424b4efff4.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793652-61b284d6-7794-432e-8db2-f3098495591d.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793681-808dd012-3e21-4283-a9bb-c8b05c5f1cff.png)
