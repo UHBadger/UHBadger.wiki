@@ -63,7 +63,7 @@ Admin only can delete user who send deletion request.
 ![image](https://user-images.githubusercontent.com/54688836/175793864-747f3392-531e-4855-93b9-b0d1b674313f.png)
 
 ## Security notes, caveats and disclaimers
- For protecting users sensitive information, we do not store unnecessary information such as social security number. We allow User to Delete their account if they do not use our application. 
+ For protecting users sensitive information, we do not store unnecessary data such as social security number. We allow users to delete their account if they do not use our application. 
  The developers is not responsible for any actions that may occur from the use of this application.
 
 ## License
