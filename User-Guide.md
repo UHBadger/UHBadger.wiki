@@ -30,7 +30,7 @@ $ meteor npm run start
 ### Landing Page
    If you are new user, you can click register button to sign up as new user.  If not, click Login button to login in your account.
 ![image](https://user-images.githubusercontent.com/54688836/175831810-16483a49-0f25-4fad-aadb-46dc17e956ea.png)
-### Client Side
+###** Client Side**
 ![image](https://user-images.githubusercontent.com/54688836/175793642-61e4d6c7-cf8e-4184-9b92-20424b4efff4.png)
 ![image](https://user-images.githubusercontent.com/54688836/175831620-273e761b-9ced-4500-802e-3c5a84eb2408.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793681-808dd012-3e21-4283-a9bb-c8b05c5f1cff.png)
