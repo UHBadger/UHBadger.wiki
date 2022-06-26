@@ -45,12 +45,16 @@ $ meteor npm run start
 ![image](https://user-images.githubusercontent.com/54688836/175793753-1a9abb5b-b43e-4233-8fe8-32d78b523dfe.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793741-0edb2226-3bb2-481e-b93a-ce167e57d88b.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793786-bc4a9a56-02c6-4722-b1b0-4b7b283ea2da.png)
+### Manage User Account
 ![image](https://user-images.githubusercontent.com/54688836/175793793-3a78eac4-89d6-4a8d-8ab9-65cace9b655d.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793808-4d62ac2c-9138-40d6-a898-cb7469c4e6ad.png)
+### Policy Page 
 ![image](https://user-images.githubusercontent.com/54688836/175793817-e7da744a-b008-4a09-902a-7b5d415bf7d1.png)
-### Admin Side
+### _Admin Side_
+### Delete Account Page
 ![image](https://user-images.githubusercontent.com/54688836/175793838-0b5309a9-580d-4fda-a69a-4bcb9ecd2330.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793844-ba98774a-0ebb-4ec6-a840-bdce761a740e.png)
+### Policy Page 
 ![image](https://user-images.githubusercontent.com/54688836/175793864-747f3392-531e-4855-93b9-b0d1b674313f.png)
 
 
