@@ -62,6 +62,9 @@ Admin only can delete user who send deletion request.
 ### Policy Page 
 ![image](https://user-images.githubusercontent.com/54688836/175793864-747f3392-531e-4855-93b9-b0d1b674313f.png)
 
+## Security notes, caveats and disclaimers
+
+
 
 
 
