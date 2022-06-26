@@ -27,7 +27,8 @@ $ meteor npm run start
 ```
 
 ## Application functionality
-### Landing Page: If you are new user, you can click register button to sign up as new user.  If not, click Login button to login in your account.
+### Landing Page
+   If you are new user, you can click register button to sign up as new user.  If not, click Login button to login in your account.
 ![image](https://user-images.githubusercontent.com/54688836/175831810-16483a49-0f25-4fad-aadb-46dc17e956ea.png)
 ### Client Side
 ![image](https://user-images.githubusercontent.com/54688836/175793642-61e4d6c7-cf8e-4184-9b92-20424b4efff4.png)
