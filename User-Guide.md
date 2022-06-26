@@ -28,17 +28,20 @@ $ meteor npm run start
 
 ## Application functionality
 ### Landing Page
-   If you are new user, you can click register button to sign up as new user.  If not, click Login button to login in your account.
+  If you are new user, you can click register button to sign up as new user.  If not, click Login button to login in your account.
 ![image](https://user-images.githubusercontent.com/54688836/175831810-16483a49-0f25-4fad-aadb-46dc17e956ea.png)
 ### _Client Side_
 ### SignUp Page
+  You need enter you firstName, lastName, Email and Password(strong).
 ![image](https://user-images.githubusercontent.com/54688836/175793642-61e4d6c7-cf8e-4184-9b92-20424b4efff4.png)
-### Spending Page
+### Spending Page 
+ You can see all spending and you can add, edit, and delete spending. it calculate total for each category and show percent of each category in doughnut chart. 
 ![image](https://user-images.githubusercontent.com/54688836/175831620-273e761b-9ced-4500-802e-3c5a84eb2408.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793681-808dd012-3e21-4283-a9bb-c8b05c5f1cff.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793692-a909a21b-48fd-4d4f-aa25-a2f40447d573.png)
 ![image](https://user-images.githubusercontent.com/54688836/175831648-164080d9-77fe-4bb4-b01c-5c77915cd350.png)
 ### Planning Page
+ you can see all plannings. Also you can add, edit and delete planning. It also who total for each category and show percent of each category in pie chart after you click the link(View Activities, and Spend Analyzer).
 ![image](https://user-images.githubusercontent.com/54688836/175793722-f66f3df2-ce9d-42f7-a10e-13ed52683169.png)
 ![image](https://user-images.githubusercontent.com/54688836/175831713-d8db24be-e474-46f2-adfe-af145578cfd2.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793738-419b23b8-b5df-4f84-a326-eaa87b0f3f28.png)
@@ -46,12 +49,14 @@ $ meteor npm run start
 ![image](https://user-images.githubusercontent.com/54688836/175793741-0edb2226-3bb2-481e-b93a-ce167e57d88b.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793786-bc4a9a56-02c6-4722-b1b0-4b7b283ea2da.png)
 ### Manage User Account
+you can change your information and send delete your account request to admin.
 ![image](https://user-images.githubusercontent.com/54688836/175793793-3a78eac4-89d6-4a8d-8ab9-65cace9b655d.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793808-4d62ac2c-9138-40d6-a898-cb7469c4e6ad.png)
 ### Policy Page 
 ![image](https://user-images.githubusercontent.com/54688836/175793817-e7da744a-b008-4a09-902a-7b5d415bf7d1.png)
 ### _Admin Side_
 ### Delete Account Page
+Admin only can delete user who send deletion request. 
 ![image](https://user-images.githubusercontent.com/54688836/175793838-0b5309a9-580d-4fda-a69a-4bcb9ecd2330.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793844-ba98774a-0ebb-4ec6-a840-bdce761a740e.png)
 ### Policy Page 
