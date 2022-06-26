@@ -29,7 +29,7 @@ $ meteor npm run start
 ## Application functionality
 ### Client Side
 ![image](https://user-images.githubusercontent.com/54688836/175793642-61e4d6c7-cf8e-4184-9b92-20424b4efff4.png)
-![image](https://user-images.githubusercontent.com/54688836/listspending.png)
+![image](https://user-images.githubusercontent.com/54688836/175831620-273e761b-9ced-4500-802e-3c5a84eb2408.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793681-808dd012-3e21-4283-a9bb-c8b05c5f1cff.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793692-a909a21b-48fd-4d4f-aa25-a2f40447d573.png)
 ![image](https://user-images.githubusercontent.com/54688836/175793663-7ebd001e-9119-4265-99e8-5ff351df4262.png)
