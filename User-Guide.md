@@ -15,52 +15,75 @@ $ meteor npm install
 After installation, you can run the application by typing:
 
 ```
-$ meteor npm run start
+$ meteor npm run start:
 ```
 The first time running the application will add default users: 
 
 ```
-$ meteor npm run start
+$ meteor npm run start:
 
-> meteor-application-template-react@ start /Users/hanyeji/Desktop/github/UHBadger/app
+> meteor-application-template-react@ start /Users/choi/Desktop/github/UHBadger/app
 > meteor --no-release-check --exclude-archs web.browser.legacy,web.cordova --settings ../config/settings.development.json
 ```
 
 ## Application functionality
+
 ### Landing Page
-  If you are new user, you can click register button to sign up as new user.  If not, click Login button to login in your account.
-![image](https://user-images.githubusercontent.com/54688836/175831810-16483a49-0f25-4fad-aadb-46dc17e956ea.png)
-### _Client Side_
-### SignUp Page
-  You need enter you firstName, lastName, Email and Password(strong).
-![image](https://user-images.githubusercontent.com/54688836/175793642-61e4d6c7-cf8e-4184-9b92-20424b4efff4.png)
-### Spending Page 
- You can see all spending and you can add, edit, and delete spending. it calculate total for each category and show percent of each category in doughnut chart. 
-![image](https://user-images.githubusercontent.com/54688836/175831620-273e761b-9ced-4500-802e-3c5a84eb2408.png)
-![image](https://user-images.githubusercontent.com/54688836/175793681-808dd012-3e21-4283-a9bb-c8b05c5f1cff.png)
-![image](https://user-images.githubusercontent.com/54688836/175793692-a909a21b-48fd-4d4f-aa25-a2f40447d573.png)
-![image](https://user-images.githubusercontent.com/54688836/175831648-164080d9-77fe-4bb4-b01c-5c77915cd350.png)
-### Planning Page
- you can see all plannings. Also you can add, edit and delete planning. It also who total for each category and show percent of each category in pie chart after you click the link(View Activities, and Spend Analyzer).
-![image](https://user-images.githubusercontent.com/54688836/175793722-f66f3df2-ce9d-42f7-a10e-13ed52683169.png)
-![image](https://user-images.githubusercontent.com/54688836/175831713-d8db24be-e474-46f2-adfe-af145578cfd2.png)
-![image](https://user-images.githubusercontent.com/54688836/175793738-419b23b8-b5df-4f84-a326-eaa87b0f3f28.png)
-![image](https://user-images.githubusercontent.com/54688836/175793753-1a9abb5b-b43e-4233-8fe8-32d78b523dfe.png)
-![image](https://user-images.githubusercontent.com/54688836/175793741-0edb2226-3bb2-481e-b93a-ce167e57d88b.png)
-![image](https://user-images.githubusercontent.com/54688836/175793786-bc4a9a56-02c6-4722-b1b0-4b7b283ea2da.png)
-### Manage User Account
-you can change your information and send delete your account request to admin.
-![image](https://user-images.githubusercontent.com/54688836/175793793-3a78eac4-89d6-4a8d-8ab9-65cace9b655d.png)
-![image](https://user-images.githubusercontent.com/54688836/175793808-4d62ac2c-9138-40d6-a898-cb7469c4e6ad.png)
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_landing.png" width="80%" height="70%"><br />
+  The landing page contains information about the most basic features that users can utilize on our website. If you are a new user, you can register as a new user by clicking the signup button. Otherwise, click Login button to log in to your account. The signup button is not visible when the user has signed in.<br /><br />
+
+### SignUp Page:
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_signup.png" width="80%" height="70%"><br />
+  A sign-up page allows users to create a new account using their firstName, lastName, Email and Password(strong).<br /><br />
+
+### Spending Page:
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_spending.png" width="80%" height="60%"><br />
+ You can see all spending and you can add, edit, and delete spending. it calculates the total for each category and shows the percent of each category in a doughnut chart.<br />
+
+### Add Spending Page:
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_addSpending.png" width="80%" height="60%"><br />
+
+### Edit Spending Page:
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_editSpending.png" width="80%" height="60%"><br />
+
+### Delete Spending Page:
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_deleteSpending.png" width="80%" height="60%"><br /><br />
+
+
+### Planning Page:
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_planning.png" width="80%" height="60%"><br />
+ you can see all plannings. Also you can add, edit and delete planning. It also who total for each category and show percent of each category in pie chart after you click the link(View Activities, and Spend Analyzer).<br />
+
+### Add Planning Page:
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_addPlanning.png" width="80%" height="60%"><br />
+
+### Edit Planning Page:
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_editPlanning.png" width="80%" height="60%"><br />
+
+### Delete Planning Page:
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_deletePlanning.png" width="80%" height="60%"><br />
+
+### Planning Analysis Page:
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_analysis.png" width="80%" height="60%"><br /><br />
+
+### Manage User Account:
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_account.png" width="80%" height="60%"><br />
+you can change your information and send delete your account request to admin.<br /><br />
+
+### Edit User Account:
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_editAccount.png" width="80%" height="60%"><br />
+
+### Delete User Account:
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_deleteAccount.png" width="80%" height="60%"><br />
+
 ### Policy Page 
-![image](https://user-images.githubusercontent.com/54688836/175793817-e7da744a-b008-4a09-902a-7b5d415bf7d1.png)
-### _Admin Side_
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_policy.png" width="80%" height="60%"><br />
+
+## _Admin Side_
 ### Delete Account Page
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_admin.png" width="80%" height="60%"><br />
 Admin only can delete user who send deletion request. 
-![image](https://user-images.githubusercontent.com/54688836/175793838-0b5309a9-580d-4fda-a69a-4bcb9ecd2330.png)
-![image](https://user-images.githubusercontent.com/54688836/175793844-ba98774a-0ebb-4ec6-a840-bdce761a740e.png)
-### Policy Page 
-![image](https://user-images.githubusercontent.com/54688836/175793864-747f3392-531e-4855-93b9-b0d1b674313f.png)
+<img src="https://github.com/UHBadger/UHBadger/blob/main/doc/UHBadger_admin2.png" width="80%" height="60%"><br />
 
 ## Security notes, caveats and disclaimers
  For protecting users sensitive information, we do not store unnecessary data such as social security number. We allow users to delete their account if they do not use our application. 
