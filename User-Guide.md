@@ -97,7 +97,7 @@ Admin can only delete user accounts who send the deletion request.<br /><br />
 
 ## Security notes, caveats and disclaimers
  For protecting users sensitive information, we do not store unnecessary data such as social security number. We allow users to delete their account if they do not want to use our application. 
- The developers is not responsible for any actions that may occur from the use of this application.
+ The developers are not responsible for any actions that may occur from the use of this application.
 
 ## License
 MIT License
